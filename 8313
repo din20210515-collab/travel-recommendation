@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About Us | Wanderlust</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">Wander<span>lust</span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="about.html">About Us</a><a href="contact.html">Contact Us</a></nav></header>
+<main>
+<section class="page-hero about-hero"><p class="eyebrow">OUR STORY</p><h1>We believe the world is <span>meant to be explored.</span></h1><p>Travel is more than reaching a destination. It is about the people we meet, the cultures we discover, and the memories we bring home.</p></section>
+<section class="about-layout section-wrap"><div><p class="eyebrow">WHO WE ARE</p><h2>Making travel inspiration simple</h2></div><div class="about-copy"><p>Wanderlust is a travel recommendation project created to help curious explorers discover memorable places around the world. We bring together ideas for relaxing beaches, remarkable temples, and fascinating countries in one easy-to-use experience.</p><p>Our goal is to make the first step of planning a trip easier. Browse recommendations, search for places that interest you, and let your curiosity guide your next adventure.</p></div></section>
+<section class="values-band"><article><strong>01</strong><h3>Discover</h3><p>Find destinations beyond your usual travel list.</p></article><article><strong>02</strong><h3>Explore</h3><p>Learn about places, cultures, and experiences.</p></article><article><strong>03</strong><h3>Connect</h3><p>Let every journey create a meaningful memory.</p></article></section>
+</main><footer class="site-footer"><a class="brand" href="index.html">Wander<span>lust</span></a><p>Made for curious travelers. © 2026 Wanderlust</p></footer></body></html>

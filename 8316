@@ -1,0 +1,37 @@
+const destinations = [
+{name:"Maldives",category:"Beach",country:"Maldives",description:"Clear turquoise water, white sand, and peaceful island escapes.",image:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85",keywords:"beach island ocean sea tropical"},
+{name:"Bali Beaches",category:"Beach",country:"Indonesia",description:"Lush coastal views, warm sunsets, and vibrant island culture.",image:"https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85",keywords:"beach bali indonesia island coast"},
+{name:"Angkor Wat",category:"Temple",country:"Cambodia",description:"A remarkable temple complex surrounded by history and nature.",image:"https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=900&q=85",keywords:"temple angkor cambodia history"},
+{name:"Kyoto Temples",category:"Temple",country:"Japan",description:"Discover serene gardens and beautiful traditional architecture.",image:"https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85",keywords:"temple kyoto japan shrine culture"},
+{name:"Italy",category:"Country",country:"Italy",description:"Enjoy art-filled cities, coastal villages, and unforgettable food.",image:"https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85",keywords:"country italy europe rome travel"},
+{name:"Japan",category:"Country",country:"Japan",description:"Experience a unique blend of modern cities and timeless traditions.",image:"https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85",keywords:"country japan asia tokyo travel"}
+];
+const resultsContainer=document.getElementById("recommendation-results");
+const searchForm=document.getElementById("search-form");
+const searchInput=document.getElementById("search-input");
+const clearButton=document.getElementById("clear-search");
+const noResults=document.getElementById("no-results");
+const resultCount=document.getElementById("result-count");
+function renderDestinations(items){
+ resultsContainer.innerHTML="";
+ items.forEach(place=>{
+  const card=document.createElement("article");card.className="destination-card";
+  const image=document.createElement("img");image.src=place.image;image.alt=place.name+" travel destination";image.loading="lazy";
+  const body=document.createElement("div");body.className="card-body";
+  const tag=document.createElement("span");tag.className="card-tag";tag.textContent=place.category+" · "+place.country;
+  const title=document.createElement("h3");title.textContent=place.name;
+  const description=document.createElement("p");description.textContent=place.description;
+  body.append(tag,title,description);card.append(image,body);resultsContainer.appendChild(card);
+ });
+ noResults.hidden=items.length!==0;
+ resultCount.textContent=items.length===destinations.length?"Showing all destinations":"Showing "+items.length+" destination(s)";
+}
+function searchDestinations(query){
+ const term=query.trim().toLowerCase();
+ if(!term)return renderDestinations(destinations);
+ const filtered=destinations.filter(place=>[place.name,place.category,place.country,place.description,place.keywords].join(" ").toLowerCase().includes(term));
+ renderDestinations(filtered);
+}
+if(searchForm)searchForm.addEventListener("submit",event=>{event.preventDefault();searchDestinations(searchInput.value);});
+if(clearButton)clearButton.addEventListener("click",()=>{searchInput.value="";renderDestinations(destinations);searchInput.focus();});
+renderDestinations(destinations);

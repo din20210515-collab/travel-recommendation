@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover beautiful beaches, temples, and destinations around the world.">
+<title>Wanderlust | Travel Recommendations</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html">Wander<span>lust</span></a>
+<nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></nav>
+<form class="search-form" id="search-form" role="search">
+<label class="sr-only" for="search-input">Search destinations</label><input id="search-input" type="search" placeholder="Search beaches, temples, countries..." autocomplete="off">
+<button type="submit">Search</button><button type="button" class="clear-btn" id="clear-search">Clear</button>
+</form>
+</header>
+<main>
+<section class="hero"><div class="hero-content"><p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p><h1>Explore the world.<br><span>Find your place.</span></h1><p class="hero-copy">From sunlit beaches to timeless temples, discover destinations that inspire your next journey.</p><a class="primary-link" href="#recommendations">Explore recommendations <span>→</span></a></div><div class="hero-note"><span class="note-dot"></span> Curated places. Unforgettable memories.</div></section>
+<section class="intro section-wrap"><p class="eyebrow">TRAVEL YOUR WAY</p><h2>A world of possibilities</h2><p>Tell us what you love and explore handpicked places around the globe. Search by destination, beach, temple, or country.</p></section>
+<section class="recommendations section-wrap" id="recommendations"><div class="section-heading"><div><p class="eyebrow">GET INSPIRED</p><h2>Travel recommendations</h2></div><p id="result-count" class="result-count">Showing all destinations</p></div><div id="recommendation-results" class="recommendation-grid" aria-live="polite"></div><p id="no-results" class="no-results" hidden>No destinations found. Try “beach”, “temple”, “Japan”, or “Italy”.</p></section>
+</main>
+<footer class="site-footer"><a class="brand" href="index.html">Wander<span>lust</span></a><p>Made for curious travelers. © 2026 Wanderlust</p></footer>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,20 @@
+# Wanderlust – Travel Recommendation Web Application
+
+A responsive travel recommendation website built with HTML, CSS, and JavaScript.
+
+## Features
+- Home, About Us, and Contact Us pages
+- Navigation menu between pages
+- Search and clear functionality for travel recommendations
+- Beach, temple, and country destination cards with images
+- Responsive layout for mobile and desktop
+
+## Run locally
+Open `index.html` in a web browser.
+
+## Deploy with GitHub Pages
+1. Open the repository Settings.
+2. Select Pages from the sidebar.
+3. Under Build and deployment, choose Deploy from a branch.
+4. Select `main` and `/ (root)`, then Save.
+5. Wait for GitHub Pages to publish the website.

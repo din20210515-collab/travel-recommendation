@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact Us | Wanderlust</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">Wander<span>lust</span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a class="active" href="contact.html">Contact Us</a></nav></header>
+<main>
+<section class="page-hero contact-hero"><p class="eyebrow">LET'S TALK</p><h1>Have a trip in <span>mind?</span></h1><p>Questions, suggestions, or a destination we should feature? Send us a message.</p></section>
+<section class="contact-layout section-wrap"><div class="contact-details"><p class="eyebrow">GET IN TOUCH</p><h2>We would love to hear from you.</h2><p>Use the form to share your thoughts with the Wanderlust team.</p><p class="contact-email">hello@wanderlust.example</p></div>
+<form class="contact-form" id="contact-form"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell us what's on your mind..." required></textarea><button class="submit-btn" type="submit">Send message <span>→</span></button><p id="form-status" class="form-status" role="status" aria-live="polite"></p></form></section>
+</main><footer class="site-footer"><a class="brand" href="index.html">Wander<span>lust</span></a><p>Made for curious travelers. © 2026 Wanderlust</p></footer>
+<script>document.getElementById('contact-form').addEventListener('submit',function(event){event.preventDefault();document.getElementById('form-status').textContent='Thank you! Your message has been prepared. This demo form does not send email yet.';this.reset();});</script>
+</body></html>
